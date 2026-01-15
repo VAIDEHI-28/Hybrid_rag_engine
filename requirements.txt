@@ -1,0 +1,7 @@
+pandas
+openpyxl
+google-generativeai
+faiss-cpu
+fastapi
+uvicorn
+python-dotenv
